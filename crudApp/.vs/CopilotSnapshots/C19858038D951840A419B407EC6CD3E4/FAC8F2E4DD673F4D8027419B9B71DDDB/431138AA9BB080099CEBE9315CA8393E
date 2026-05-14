@@ -1,0 +1,12 @@
+﻿using crudApp.Entities;
+
+namespace crudApp.Repositories.Interfaces
+{
+    public interface IStudentrepository
+    {
+        Task<IEnumerable<Student>> GetAllAsync();
+        Task<Student> CreateAsync(Student student);
+
+        Task<Student?> GetByIdAsync(int id);
+    }
+}

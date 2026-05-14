@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\hubs\\studentcounthub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\hubs\\studentcounthub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\AppData\\Local\\Temp\\VisualStudio\\copilot-vs\\plan-035898c1-958d-4018-a419-b407ec6cd3e4.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\dtos\\student\\updatestudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\dtos\\student\\updatestudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\repositories\\implementations\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\repositories\\implementations\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\repositories\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\repositories\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\dtos\\student\\studentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\dtos\\student\\studentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\dtos\\student\\createstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\dtos\\student\\createstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\crudapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\crudapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|c:\\users\\dell\\desktop\\practice app\\crudapp\\crudapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|crudApp\\crudApp.csproj|solutionrelative:crudapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentCountHub.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Hubs\\StudentCountHub.cs",
+              "RelativeDocumentMoniker": "crudApp\\Hubs\\StudentCountHub.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Hubs\\StudentCountHub.cs",
+              "RelativeToolTip": "crudApp\\Hubs\\StudentCountHub.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T19:26:46.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "plan-035898c1-958d-4018-a419-b407ec6cd3e4.md",
+              "DocumentMoniker": "C:\\Users\\DELL\\AppData\\Local\\Temp\\VisualStudio\\copilot-vs\\plan-035898c1-958d-4018-a419-b407ec6cd3e4.md",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\VisualStudio\\copilot-vs\\plan-035898c1-958d-4018-a419-b407ec6cd3e4.md",
+              "ToolTip": "C:\\Users\\DELL\\AppData\\Local\\Temp\\VisualStudio\\copilot-vs\\plan-035898c1-958d-4018-a419-b407ec6cd3e4.md [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\VisualStudio\\copilot-vs\\plan-035898c1-958d-4018-a419-b407ec6cd3e4.md [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-14T19:23:18.906Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\appsettings.json",
+              "RelativeDocumentMoniker": "crudApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\appsettings.json",
+              "RelativeToolTip": "crudApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T19:11:42.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "crudApp\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "crudApp\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:39:38.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Program.cs",
+              "RelativeDocumentMoniker": "crudApp\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Program.cs",
+              "RelativeToolTip": "crudApp\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T14:17:09.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateStudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\DTOs\\Student\\UpdateStudentDto.cs",
+              "RelativeDocumentMoniker": "crudApp\\DTOs\\Student\\UpdateStudentDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\DTOs\\Student\\UpdateStudentDto.cs",
+              "RelativeToolTip": "crudApp\\DTOs\\Student\\UpdateStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T19:10:06.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentResponsedto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\DTOs\\Student\\StudentResponsedto.cs",
+              "RelativeDocumentMoniker": "crudApp\\DTOs\\Student\\StudentResponsedto.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\DTOs\\Student\\StudentResponsedto.cs",
+              "RelativeToolTip": "crudApp\\DTOs\\Student\\StudentResponsedto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:50:37.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Repositories\\Implementations\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "crudApp\\Repositories\\Implementations\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Repositories\\Implementations\\StudentRepository.cs",
+              "RelativeToolTip": "crudApp\\Repositories\\Implementations\\StudentRepository.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAgwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:40:45.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IStudentrepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Repositories\\Interfaces\\IStudentrepository.cs",
+              "RelativeDocumentMoniker": "crudApp\\Repositories\\Interfaces\\IStudentrepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Repositories\\Interfaces\\IStudentrepository.cs",
+              "RelativeToolTip": "crudApp\\Repositories\\Interfaces\\IStudentrepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:41:11.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateStudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\DTOs\\Student\\CreateStudentDto.cs",
+              "RelativeDocumentMoniker": "crudApp\\DTOs\\Student\\CreateStudentDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\DTOs\\Student\\CreateStudentDto.cs",
+              "RelativeToolTip": "crudApp\\DTOs\\Student\\CreateStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:01:14.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "crudApp\\Entities\\Course.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Entities\\Course.cs",
+              "RelativeToolTip": "crudApp\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T14:42:25.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "crudApp\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Entities\\Student.cs",
+              "RelativeToolTip": "crudApp\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T14:42:15.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "crudApp\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "crudApp\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T14:25:48.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "crudApp.csproj",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\crudApp.csproj",
+              "RelativeDocumentMoniker": "crudApp\\crudApp.csproj",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\crudApp.csproj",
+              "RelativeToolTip": "crudApp\\crudApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-14T14:23:58.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "crudApp\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\practice app\\crudApp\\crudApp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "crudApp\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T14:20:47.6Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

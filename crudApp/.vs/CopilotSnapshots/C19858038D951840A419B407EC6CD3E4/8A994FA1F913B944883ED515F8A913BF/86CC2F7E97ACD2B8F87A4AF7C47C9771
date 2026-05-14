@@ -1,0 +1,20 @@
+﻿using crudApp.DbContext;
+using crudApp.Entities;
+
+namespace crudApp.Repositories.Implementations
+{
+    public class StudentRepository
+    {
+        private readonly AppDbContext _context;
+
+        public StudentRepository(AppDbContext dbContext)
+        {
+            _context = dbContext;
+        }
+
+        public async Task<IEnumerable<Student>> GetAllAsync()
+        {
+            return await _context.Students.ToListAsync();
+        }
+    }
+}
